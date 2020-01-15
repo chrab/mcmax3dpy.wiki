@@ -1,4 +1,4 @@
-## Welcome to the MCMax3D and mcmax3dpy wiki!
+# Welcome to the MCMax3D and mcmax3dpy wiki!
 
 This wiki should provide documentation for the use of MCMax3D and mcmax3dpy.
 
