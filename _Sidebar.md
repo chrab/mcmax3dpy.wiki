@@ -1,4 +1,4 @@
 * Home
-* Installation
+* [Installation](Installation)
 * Input Examples
 * Tips & Tricks
